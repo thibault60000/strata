@@ -1,0 +1,17 @@
+{
+  "port": 8765,
+  "plateau": [230, 230, 240],
+  "imprimante": "Generic FDM 230",
+  "modele_imprimante": "generique",
+  "buse": 0.4,
+  "filament": "PLA",
+  "orca": "C:\\Program Files\\OrcaSlicer\\orca-slicer.exe",
+  "jeu_min": 0.1,
+  "remplissage_estime": 0.15,
+  "densite": {
+    "PLA": 1.24,
+    "PETG": 1.27,
+    "ABS": 1.04,
+    "TPU": 1.21
+  }
+}

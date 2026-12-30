@@ -1,0 +1,131 @@
+/*
+  theme.css — thèmes et variables visuelles de STRATA.
+  Commutable en direct depuis la fenêtre Réglages (data-theme sur <html>).
+*/
+:root,
+:root[data-theme="obsidian"] {
+  --fond: #070b12;
+  --fond-3d: #09101a;
+  --fond-3d-haut: #111f33;
+  --panneau: rgba(12, 19, 30, 0.94);
+  --panneau-2: #111b2a;
+  --bordure: #1d2b40;
+  --texte: #d8e4f5;
+  --texte-fort: #f4f8ff;
+  --texte-doux: #8296b2;
+  --accent: #3fd0ff;
+  --accent-2: #ff8a3d;
+  --ok: #5fe08a;
+  --attention: #ffcf4a;
+  --erreur: #ff5470;
+  --coupe: #ff5470;
+  --cote: #ffcf4a;
+  --mesure: #3fd0ff;
+  --plateau: #1d2e45;
+  --lueur: 0 0 18px color-mix(in srgb, var(--accent) 26%, transparent);
+  --lueur-logo: drop-shadow(0 0 7px color-mix(in srgb, var(--accent) 36%, transparent));
+  --barre: rgba(130, 150, 178, 0.28);
+  --barre-survol: color-mix(in srgb, var(--accent) 55%, transparent);
+  --ombre-tiroir: 0 0 32px rgba(0, 0, 0, 0.62);
+  --survol: color-mix(in srgb, var(--accent) 14%, transparent);
+  --voile: rgba(3, 6, 11, 0.66);
+  --ombre-menu: 0 12px 32px rgba(0, 0, 0, 0.52);
+  --squelette: rgba(130, 150, 178, 0.12);
+  --squelette-reflet: color-mix(in srgb, var(--accent) 22%, transparent);
+  --bulle-moi: color-mix(in srgb, var(--accent) 14%, transparent);
+  --bulle-claude: #0f1724;
+  --code-fond: rgba(255, 255, 255, 0.06);
+  --fichier: #ff8a3d;
+  --rayon: 10px;
+  --police: "Segoe UI", "Inter", system-ui, sans-serif;
+  --police-mono: "Cascadia Code", "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+
+:root[data-theme="studio"] {
+  --fond: #edf1f6;
+  --fond-3d: #e5ebf3;
+  --fond-3d-haut: #f7f9fc;
+  --panneau: rgba(255, 255, 255, 0.96);
+  --panneau-2: #f4f7fb;
+  --bordure: #d3dce8;
+  --texte: #1f2b3d;
+  --texte-fort: #0c1420;
+  --texte-doux: #5c6e87;
+  --accent: #0284c7;
+  --accent-2: #ea580c;
+  --ok: #15803d;
+  --attention: #ca8a04;
+  --erreur: #dc2626;
+  --coupe: #e11d48;
+  --cote: #f59e0b;
+  --mesure: #0284c7;
+  --plateau: #b7c5d8;
+  --lueur: 0 2px 12px color-mix(in srgb, var(--accent) 22%, transparent);
+  --lueur-logo: drop-shadow(0 1px 4px rgba(2, 132, 199, 0.22));
+  --barre: rgba(92, 110, 135, 0.28);
+  --ombre-tiroir: 0 0 28px rgba(15, 23, 42, 0.16);
+  --voile: rgba(15, 23, 42, 0.35);
+  --ombre-menu: 0 10px 28px rgba(15, 23, 42, 0.16);
+  --squelette: rgba(92, 110, 135, 0.14);
+  --bulle-claude: #ffffff;
+  --code-fond: rgba(15, 23, 42, 0.06);
+  --fichier: #ea580c;
+}
+
+:root[data-theme="graphite"] {
+  --fond: #111317;
+  --fond-3d: #14171d;
+  --fond-3d-haut: #1f242e;
+  --panneau: rgba(24, 27, 33, 0.95);
+  --panneau-2: #1f232b;
+  --bordure: #2f3542;
+  --texte: #e1e5ed;
+  --texte-fort: #ffffff;
+  --texte-doux: #8b94a6;
+  --accent: #38bdf8;
+  --accent-2: #fb923c;
+  --plateau: #2c3340;
+  --bulle-claude: #1b1f27;
+}
+
+:root[data-theme="nord"] {
+  --fond: #191f2a;
+  --fond-3d: #1d2431;
+  --fond-3d-haut: #283244;
+  --panneau: rgba(33, 40, 54, 0.95);
+  --panneau-2: #283142;
+  --bordure: #38445c;
+  --texte: #e5e9f0;
+  --texte-fort: #eceff4;
+  --texte-doux: #97a6bd;
+  --accent: #88c0d0;
+  --accent-2: #ebcb8b;
+  --ok: #a3be8c;
+  --attention: #ebcb8b;
+  --erreur: #bf616a;
+  --coupe: #bf616a;
+  --cote: #ebcb8b;
+  --mesure: #88c0d0;
+  --plateau: #3b475e;
+  --bulle-claude: #232b3a;
+  --fichier: #d08770;
+}
+
+:root[data-theme="amber"] {
+  --fond: #0d0b09;
+  --fond-3d: #110e0b;
+  --fond-3d-haut: #211a12;
+  --panneau: rgba(23, 19, 15, 0.95);
+  --panneau-2: #1f1914;
+  --bordure: #352a20;
+  --texte: #efe5d8;
+  --texte-fort: #fff8ee;
+  --texte-doux: #a69582;
+  --accent: #f59e0b;
+  --accent-2: #38bdf8;
+  --cote: #fbbf24;
+  --mesure: #38bdf8;
+  --plateau: #362a1e;
+  --bulle-claude: #1b1611;
+  --fichier: #f59e0b;
+}

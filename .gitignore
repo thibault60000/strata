@@ -1,0 +1,29 @@
+# Python & local environments
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local runtime state, caches & logs
+.cache/
+.webview/
+.etat.json
+*.log
+
+# Local machine configuration (auto-created from config.example.json)
+config.json
+
+# Generated outputs & ad-hoc captures
+exports/
+captures/
+
+# User-downloaded 3D libraries (often large or non-redistributable)
+bibliotheque/
+
+# Track only public showcase & template models; keep personal models local
+models/*.py
+!models/support_trofeo_r9.py
+!models/coffret.py
+!models/_modele_vierge.py
+
+# Local Claude Code overrides
+.claude/settings.local.json

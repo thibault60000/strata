@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python -m engine.pilote:*)",
+      "Bash(.venv/Scripts/python -m engine.check:*)",
+      "Bash(.venv/Scripts/python -m engine.export:*)",
+      "Bash(.venv/Scripts/python -m engine.build:*)",
+      "Bash(.venv\\Scripts\\python -m engine.pilote:*)",
+      "Bash(.venv\\Scripts\\python -m engine.check:*)",
+      "Bash(.venv\\Scripts\\python -m engine.export:*)",
+      "Bash(.venv\\Scripts\\python -m engine.build:*)",
+      "Read(captures/**)",
+      "Read(exports/**)",
+      "Edit(models/**)",
+      "Write(models/**)"
+    ]
+  }
+}

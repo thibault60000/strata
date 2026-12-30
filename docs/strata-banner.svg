@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e1a2d"/>
+      <stop offset="55%" stop-color="#09111e"/>
+      <stop offset="100%" stop-color="#131a28"/>
+    </linearGradient>
+    <linearGradient id="s1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2286c3"/>
+      <stop offset="100%" stop-color="#144e7a"/>
+    </linearGradient>
+    <linearGradient id="s2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#43cbff"/>
+      <stop offset="100%" stop-color="#1e88d4"/>
+    </linearGradient>
+    <linearGradient id="s3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a8f0ff"/>
+      <stop offset="100%" stop-color="#38c4ff"/>
+    </linearGradient>
+    <radialGradient id="nozzle" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffd2a6"/>
+      <stop offset="55%" stop-color="#ff8a3d"/>
+      <stop offset="100%" stop-color="#e25a12"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3fd0ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#3fd0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff8a3d" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ff8a3d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="216" rx="20" fill="url(#card)" stroke="#1d2d44" stroke-width="2"/>
+  <!-- Subtle technical grid -->
+  <g stroke="#3fd0ff" stroke-opacity="0.06" stroke-width="1">
+    <path d="M40 0v220M120 0v220M200 0v220M280 0v220M360 0v220M440 0v220M520 0v220M600 0v220M680 0v220M760 0v220M840 0v220M920 0v220"/>
+    <path d="M0 44h960M0 110h960M0 176h960"/>
+  </g>
+  <ellipse cx="148" cy="110" rx="140" ry="95" fill="url(#halo)"/>
+  <ellipse cx="830" cy="110" rx="130" ry="85" fill="url(#halo2)"/>
+
+  <!-- Logo icon -->
+  <g transform="translate(56, 30) scale(0.625)">
+    <rect x="8" y="8" width="240" height="240" rx="56" fill="#0b1524" stroke="#3fd0ff" stroke-opacity="0.32" stroke-width="2.5"/>
+    <path d="M128 214 L46 168 L128 122 L210 168 Z" fill="url(#s1)" opacity="0.92"/>
+    <path d="M46 168 L128 214 L210 168" fill="none" stroke="#6ce0ff" stroke-opacity="0.35" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M128 176 L46 130 L128 84 L210 130 Z" fill="url(#s2)" opacity="0.95"/>
+    <path d="M46 130 L128 176 L210 130" fill="none" stroke="#b3f2ff" stroke-opacity="0.48" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M128 138 L52 95 L128 52 L204 95 Z" fill="url(#s3)"/>
+    <path d="M52 95 L128 138 L204 95 L128 52 Z" fill="none" stroke="#e9fbff" stroke-opacity="0.7" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="128" cy="95" r="14" fill="url(#nozzle)"/>
+    <circle cx="123" cy="90" r="4" fill="#fff6eb" opacity="0.85"/>
+  </g>
+
+  <!-- Wordmark & tagline -->
+  <text x="256" y="106" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="60" font-weight="800" letter-spacing="12" fill="#e6f1ff">STRAT<tspan fill="#ff8a3d">A</tspan></text>
+  <text x="258" y="146" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="20" font-weight="400" fill="#92a7c4">Live AI-driven parametric 3D CAD &amp; printing studio</text>
+  <text x="258" y="176" font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#5fe08a">build123d  ·  Three.js  ·  Orca Slicer  ·  Claude Code</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#132238"/>
+      <stop offset="100%" stop-color="#070c14"/>
+    </linearGradient>
+    <linearGradient id="s1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2286c3"/>
+      <stop offset="100%" stop-color="#144e7a"/>
+    </linearGradient>
+    <linearGradient id="s2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#43cbff"/>
+      <stop offset="100%" stop-color="#1e88d4"/>
+    </linearGradient>
+    <linearGradient id="s3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a8f0ff"/>
+      <stop offset="100%" stop-color="#38c4ff"/>
+    </linearGradient>
+    <radialGradient id="nozzle" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffd2a6"/>
+      <stop offset="55%" stop-color="#ff8a3d"/>
+      <stop offset="100%" stop-color="#e25a12"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff8a3d" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff8a3d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="9" y="9" width="238" height="238" rx="55" fill="none" stroke="#3fd0ff" stroke-opacity="0.26" stroke-width="2"/>
+
+  <!-- Bottom stratum -->
+  <path d="M128 214 L46 168 L128 122 L210 168 Z" fill="url(#s1)" opacity="0.92"/>
+  <path d="M46 168 L128 214 L210 168" fill="none" stroke="#6ce0ff" stroke-opacity="0.35" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Middle stratum -->
+  <path d="M128 176 L46 130 L128 84 L210 130 Z" fill="url(#s2)" opacity="0.95"/>
+  <path d="M46 130 L128 176 L210 130" fill="none" stroke="#b3f2ff" stroke-opacity="0.48" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Top stratum -->
+  <path d="M128 138 L52 95 L128 52 L204 95 Z" fill="url(#s3)"/>
+  <path d="M52 95 L128 138 L204 95 L128 52 Z" fill="none" stroke="#e9fbff" stroke-opacity="0.7" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Active nozzle point & subtle glow -->
+  <circle cx="128" cy="95" r="34" fill="url(#glow)"/>
+  <circle cx="128" cy="95" r="14" fill="url(#nozzle)"/>
+  <circle cx="123" cy="90" r="4" fill="#fff6eb" opacity="0.85"/>
+</svg>
